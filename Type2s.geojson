@@ -16093,6 +16093,52 @@
 },
 {
   "type": "Feature",
+  "id": "node/8112888364",
+  "properties": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Powerdot",
+    "brand:wikidata": "Q123574541",
+    "capacity": "2",
+    "email": "ajuda@powerdot.pt",
+    "fee": "yes",
+    "manufacturer": "Magnum Cap",
+    "maxstay": "unlimited",
+    "model": "MC CWB",
+    "motorcar": "yes",
+    "name": "MBR-90001",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Powerdot",
+    "operator:wikidata": "Q123574541",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 180 292",
+    "ref": "MBR-90001",
+    "ref:EU:EVSE": "PT*HRZ*E*MBR*90001*1;PT*HRZ*E*MBR*90001*2",
+    "socket:type2": "2",
+    "socket:type2:current": "32",
+    "socket:type2:output": "22 kW",
+    "socket:type2:voltage": "400",
+    "website": "https://powerdot.eu/",
+    "id": "node/8112888364"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -7.6139928,
+      40.9784801
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/8112945346",
   "properties": {
     "access": "yes",
@@ -40951,46 +40997,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/9238885739",
-  "properties": {
-    "access": "yes",
-    "amenity": "charging_station",
-    "authentication:membership_card": "yes",
-    "authentication:none": "no",
-    "capacity": "1",
-    "fee": "yes",
-    "maxstay": "unlimited",
-    "motorcar": "yes",
-    "name": "OER-00163",
-    "network": "Mobi.E",
-    "old_ref": "OER-00107",
-    "opening_hours": "24/7",
-    "operator": "GreenCharge",
-    "parking:fee": "no",
-    "payment:app": "yes",
-    "payment:cards": "no",
-    "payment:cash": "no",
-    "payment:membership_card": "yes",
-    "phone": "+351 800 210 432",
-    "ref": "OER-00163",
-    "ref:EU:EVSE": "PT*GRN*E*OER*00163*1",
-    "socket:type2": "1",
-    "socket:type2:current": "32",
-    "socket:type2:output": "22 kW",
-    "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt/",
-    "id": "node/9238885739"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      -9.3021858,
-      38.7014646
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/9238885740",
   "properties": {
     "access": "yes",
@@ -65405,6 +65411,8 @@
     "maxstay": "unlimited",
     "motorcar": "yes",
     "network": "Mobi.E",
+    "old_ref": "VNG-00130",
+    "old_ref:EU:EVSE": "PT*HGP*E*VNG*00130*01",
     "opening_hours": "24/7",
     "operator": "High Green Power",
     "parking:fee": "yes",
@@ -65412,13 +65420,13 @@
     "payment:cards": "no",
     "payment:cash": "no",
     "payment:membership_card": "yes",
-    "ref": "VNG-00130",
-    "ref:EU:EVSE": "PT*HGP*E*VNG*00130*01",
+    "ref": "VNG-HOTEL-REBELLO-00130",
+    "ref:EU:EVSE": "PT*HGP*E301",
     "socket:type2": "1",
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt/",
+    "website": "https://www.highgreenpower.pt/",
     "id": "node/11275817603"
   },
   "geometry": {
@@ -69221,6 +69229,8 @@
     "maxstay": "unlimited",
     "motorcar": "yes",
     "network": "Mobi.E",
+    "old_ref": "VNG-00145",
+    "old_ref:EU:EVSE": "PT*HGP*E*VNG*00145*01",
     "opening_hours": "24/7",
     "operator": "High Green Power",
     "parking:fee": "yes",
@@ -69228,13 +69238,13 @@
     "payment:cards": "no",
     "payment:cash": "no",
     "payment:membership_card": "yes",
-    "ref": "VNG-00145",
-    "ref:EU:EVSE": "PT*HGP*E*VNG*00145*01",
+    "ref": "VNG-HOTEL-REBELLO-00145",
+    "ref:EU:EVSE": "PT*HGP*E298",
     "socket:type2": "1",
     "socket:type2:current": "32",
     "socket:type2:output": "7.4 kW",
     "socket:type2:voltage": "230",
-    "website": "https://www.mobie.pt/",
+    "website": "https://www.highgreenpower.pt/",
     "id": "node/11429979672"
   },
   "geometry": {
@@ -80254,6 +80264,45 @@
     "coordinates": [
       -7.9204983,
       39.7498299
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12090293628",
+  "properties": {
+    "access": "yes",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "High Green Power",
+    "capacity": "1",
+    "fee": "yes",
+    "man_made": "charge_point",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "High Green Power",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "ref": "PNV-00004",
+    "ref:EU:EVSE": "PT*HGP*E*PNV*00004*01",
+    "socket:type2": "1",
+    "socket:type2:current": "32",
+    "socket:type2:output": "22 kW",
+    "socket:type2:voltage": "400",
+    "website": "https://www.mobie.pt/",
+    "id": "node/12090293628"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -7.849924,
+      39.7712516
     ]
   }
 },
@@ -111458,51 +111507,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12645833807",
-  "properties": {
-    "access": "yes",
-    "authentication:app": "yes",
-    "authentication:membership_card": "yes",
-    "authentication:none": "no",
-    "brand": "Galp electric",
-    "brand:wikidata": "Q135275372",
-    "capacity": "2",
-    "email": "veiculoeletrico@galp.com",
-    "fee": "yes",
-    "level": "0",
-    "location": "underground",
-    "man_made": "charge_point",
-    "maxstay": "unlimited",
-    "motorcar": "yes",
-    "network": "Mobi.E",
-    "opening_hours": "08:00-23:00",
-    "operator": "Galp Power",
-    "operator:wikidata": "Q135275372",
-    "parking:fee": "yes",
-    "payment:app": "yes",
-    "payment:cards": "no",
-    "payment:cash": "no",
-    "payment:membership_card": "yes",
-    "phone": "+351 800 249 249",
-    "ref": "LLE-00112",
-    "ref:EU:EVSE": "PT*GLP*ELLE*00112*01;PT*GLP*ELLE*00112*02",
-    "socket:type2": "2",
-    "socket:type2:current": "32",
-    "socket:type2:output": "7.4 kW",
-    "socket:type2:voltage": "230",
-    "website": "https://www.mobie.pt/",
-    "id": "node/12645833807"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      -7.9978948,
-      37.0980873
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12645833809",
   "properties": {
     "access": "yes",
@@ -114686,6 +114690,8 @@
     "maxstay": "unlimited",
     "motorcar": "yes",
     "network": "Mobi.E",
+    "old_ref": "VNG-00149",
+    "old_ref:EU:EVSE": "PT*HGP*E*VNG*00149*01",
     "opening_hours": "24/7",
     "operator": "High Green Power",
     "parking:fee": "yes",
@@ -114693,13 +114699,13 @@
     "payment:cards": "no",
     "payment:cash": "no",
     "payment:membership_card": "yes",
-    "ref": "VNG-00149",
-    "ref:EU:EVSE": "PT*HGP*E*VNG*00149*01",
+    "ref": "VNG-HOTEL-REBELLO-00149",
+    "ref:EU:EVSE": "PT*HGP*E302",
     "socket:type2": "1",
     "socket:type2:current": "32",
     "socket:type2:output": "7.4 kW",
     "socket:type2:voltage": "230",
-    "website": "https://www.mobie.pt/",
+    "website": "https://www.highgreenpower.pt/",
     "id": "node/12660987617"
   },
   "geometry": {
@@ -114725,6 +114731,8 @@
     "maxstay": "unlimited",
     "motorcar": "yes",
     "network": "Mobi.E",
+    "old_ref": "VNG-00148",
+    "old_ref:EU:EVSE": "PT*HGP*E*VNG*00148*01",
     "opening_hours": "24/7",
     "operator": "High Green Power",
     "parking:fee": "yes",
@@ -114732,13 +114740,13 @@
     "payment:cards": "no",
     "payment:cash": "no",
     "payment:membership_card": "yes",
-    "ref": "VNG-00148",
-    "ref:EU:EVSE": "PT*HGP*E*VNG*00148*01",
+    "ref": "VNG-HOTEL-REBELLO-00148",
+    "ref:EU:EVSE": "PT*HGP*E303",
     "socket:type2": "1",
     "socket:type2:current": "32",
     "socket:type2:output": "7.4 kW",
     "socket:type2:voltage": "230",
-    "website": "https://www.mobie.pt/",
+    "website": "https://www.highgreenpower.pt/",
     "id": "node/12660987618"
   },
   "geometry": {
@@ -114764,6 +114772,8 @@
     "maxstay": "unlimited",
     "motorcar": "yes",
     "network": "Mobi.E",
+    "old_ref": "VNG-00146",
+    "old_ref:EU:EVSE": "PT*HGP*E*VNG*00146*01",
     "opening_hours": "24/7",
     "operator": "High Green Power",
     "parking:fee": "yes",
@@ -114771,13 +114781,13 @@
     "payment:cards": "no",
     "payment:cash": "no",
     "payment:membership_card": "yes",
-    "ref": "VNG-00146",
-    "ref:EU:EVSE": "PT*HGP*E*VNG*00146*01",
+    "ref": "VNG-HOTEL-REBELLO-00146",
+    "ref:EU:EVSE": "PT*HGP*E299",
     "socket:type2": "1",
     "socket:type2:current": "32",
     "socket:type2:output": "7.4 kW",
     "socket:type2:voltage": "230",
-    "website": "https://www.mobie.pt/",
+    "website": "https://www.highgreenpower.pt/",
     "id": "node/12660987619"
   },
   "geometry": {
@@ -114803,6 +114813,8 @@
     "maxstay": "unlimited",
     "motorcar": "yes",
     "network": "Mobi.E",
+    "old_ref": "VNG-00147",
+    "old_ref:EU:EVSE": "PT*HGP*E*VNG*00147*01",
     "opening_hours": "24/7",
     "operator": "High Green Power",
     "parking:fee": "yes",
@@ -114810,13 +114822,13 @@
     "payment:cards": "no",
     "payment:cash": "no",
     "payment:membership_card": "yes",
-    "ref": "VNG-00147",
-    "ref:EU:EVSE": "PT*HGP*E*VNG*00147*01",
+    "ref": "VNG-HOTEL-REBELLO-00147",
+    "ref:EU:EVSE": "PT*HGP*E297",
     "socket:type2": "1",
     "socket:type2:current": "32",
     "socket:type2:output": "7.4 kW",
     "socket:type2:voltage": "230",
-    "website": "https://www.mobie.pt/",
+    "website": "https://www.highgreenpower.pt/",
     "id": "node/12660987620"
   },
   "geometry": {
@@ -114842,6 +114854,8 @@
     "maxstay": "unlimited",
     "motorcar": "yes",
     "network": "Mobi.E",
+    "old_ref": "VNG-00131",
+    "old_ref:EU:EVSE": "PT*HGP*E*VNG*00131*01",
     "opening_hours": "24/7",
     "operator": "High Green Power",
     "parking:fee": "yes",
@@ -114849,13 +114863,13 @@
     "payment:cards": "no",
     "payment:cash": "no",
     "payment:membership_card": "yes",
-    "ref": "VNG-00131",
-    "ref:EU:EVSE": "PT*HGP*E*VNG*00131*01",
+    "ref": "VNG-HOTEL-REBELLO-00131",
+    "ref:EU:EVSE": "PT*HGP*E300",
     "socket:type2": "1",
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt/",
+    "website": "https://www.highgreenpower.pt/",
     "id": "node/12660987621"
   },
   "geometry": {
@@ -137068,6 +137082,49 @@
     "coordinates": [
       -9.167086,
       38.8289897
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12993975876",
+  "properties": {
+    "access": "yes",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Galp electric",
+    "brand:wikidata": "Q135275372",
+    "capacity": "2",
+    "email": "veiculoeletrico@galp.com",
+    "fee": "yes",
+    "man_made": "charge_point",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Galp Power",
+    "operator:wikidata": "Q135275372",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 249 249",
+    "ref": "ALQ-00023",
+    "ref:EU:EVSE": "PT*GLP*EALQ*00023*01;PT*GLP*EALQ*00023*02",
+    "socket:type2": "2",
+    "socket:type2:current": "32",
+    "socket:type2:output": "22 kW",
+    "socket:type2:voltage": "400",
+    "website": "https://www.mobie.pt/",
+    "id": "node/12993975876"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -8.9811502,
+      39.0242844
     ]
   }
 },
@@ -190974,6 +191031,48 @@
 },
 {
   "type": "Feature",
+  "id": "node/14386088127",
+  "properties": {
+    "access": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Galp electric",
+    "brand:wikidata": "Q135275372",
+    "capacity": "2",
+    "email": "veiculoeletrico@galp.com",
+    "fee": "yes",
+    "man_made": "charge_point",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Galp Power",
+    "operator:wikidata": "Q135275372",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 249 249",
+    "ref": "TNV-00036",
+    "ref:EU:EVSE": "PT*GLP*ETNV*00036*01;PT*GLP*ETNV*00036*02",
+    "socket:type2": "2",
+    "socket:type2:current": "32",
+    "socket:type2:output": "22 kW",
+    "socket:type2:voltage": "400",
+    "website": "https://www.galp.com/",
+    "id": "node/14386088127"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -8.534913,
+      39.4700967
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/14391482945",
   "properties": {
     "access": "yes",
@@ -192043,6 +192142,90 @@
 },
 {
   "type": "Feature",
+  "id": "node/14426673002",
+  "properties": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "wowplug",
+    "capacity": "2",
+    "email": "suporte@wowplug.com",
+    "fee": "yes",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "name": "LSB-01401",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "True Kare",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "ref": "LSB-01401",
+    "ref:EU:EVSE": "PT*TRK*E*LSB*01401*01;PT*TRK*E*LSB*01401*02",
+    "socket:type2": "2",
+    "socket:type2:current": "32",
+    "socket:type2:output": "22 kW",
+    "socket:type2:voltage": "400",
+    "website": "https://www.wowplug.com/",
+    "id": "node/14426673002"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -9.1253385,
+      38.7538078
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14429426490",
+  "properties": {
+    "access": "yes",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Iberdrola",
+    "brand:wikidata": "Q1437502",
+    "capacity": "2",
+    "email": "comercial@iberdrola.pt",
+    "fee": "yes",
+    "indoor": "yes",
+    "location": "underground",
+    "man_made": "charge_point",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "09:00-21:30",
+    "operator": "Iberdrola",
+    "operator:wikidata": "Q1437502",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 607 717",
+    "ref": "SNT-00242",
+    "ref:EU:EVSE": "PT*IBD*E*SNT*00242*01;PT*IBD*E*SNT*00242*02",
+    "socket:type2": "2",
+    "socket:type2:current": "32",
+    "socket:type2:output": "22 kW",
+    "socket:type2:voltage": "400",
+    "id": "node/14429426490"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -9.3275956,
+      38.7920952
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/14437470704",
   "properties": {
     "access": "yes",
@@ -192085,6 +192268,51 @@
     "coordinates": [
       -9.1787766,
       38.7052297
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14440284646",
+  "properties": {
+    "access": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Iberdrola",
+    "brand:wikidata": "Q1437502",
+    "capacity": "2",
+    "email": "comercial@iberdrola.pt",
+    "fee": "yes",
+    "fixme": "Mover para a localização exacta",
+    "man_made": "charge_point",
+    "manufacturer": "Ingeteam",
+    "maxstay": "unlimited",
+    "model": "Fusion",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Iberdrola",
+    "operator:wikidata": "Q1437502",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 607 717",
+    "ref": "GDL-00078",
+    "ref:EU:EVSE": "PT*IBD*E*GDL*00078*01;PT*IBD*E*GDL*00078*02",
+    "socket:type2_cable": "2",
+    "socket:type2_cable:current": "30",
+    "socket:type2_cable:output": "21 kW",
+    "socket:type2_cable:voltage": "400",
+    "website": "https://www.iberdrola.pt/",
+    "id": "node/14440284646"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -8.7059486,
+      38.2820771
     ]
   }
 }
