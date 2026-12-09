@@ -2416,8 +2416,8 @@
 {
   "type": "node",
   "id": 10990283012,
-  "lat": 38.7667276,
-  "lon": -9.1730869,
+  "lat": 38.7667550,
+  "lon": -9.1730665,
   "tags": {
     "access": "yes",
     "authentication:app": "yes",
@@ -2430,7 +2430,9 @@
     "email": "support.portugal@atlante.energy",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "wallbox",
     "maxstay": "unlimited",
+    "model": "SN 120",
     "motorcar": "yes",
     "network": "Mobi.E",
     "old_ref": "LSB-00596;LSB-00670",
@@ -2449,14 +2451,14 @@
     "socket:type2_combo:current": "400",
     "socket:type2_combo:output": "120 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "website": "https://atlante.energy/"
   }
 },
 {
   "type": "node",
   "id": 10990283013,
-  "lat": 38.7667681,
-  "lon": -9.1730590,
+  "lat": 38.7667146,
+  "lon": -9.1730948,
   "tags": {
     "access": "yes",
     "authentication:app": "yes",
@@ -2465,11 +2467,13 @@
     "brand": "Atlante",
     "brand:wikidata": "Q126913632",
     "capacity": "2",
-    "charge_point:output": "50 kW",
+    "charge_point:output": "60 kW",
     "email": "support.portugal@atlante.energy",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "wallbox",
     "maxstay": "unlimited",
+    "model": "SN 60",
     "motorcar": "yes",
     "network": "Mobi.E",
     "old_ref": "LSB-00595",
@@ -2490,9 +2494,9 @@
     "socket:chademo:voltage": "500",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "150",
-    "socket:type2_combo:output": "50 kW",
+    "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "500",
-    "website": "https://www.mobie.pt/"
+    "website": "https://atlante.energy/"
   }
 },
 {
@@ -5231,6 +5235,49 @@
     "socket:type2_combo:output": "150 kW",
     "socket:type2_combo:voltage": "1000",
     "website": "https://www.mobie.pt/"
+  }
+},
+{
+  "type": "node",
+  "id": 12060091336,
+  "lat": 37.1262412,
+  "lon": -8.4043727,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Iberdrola bp pulse",
+    "capacity": "2",
+    "charging_station:output": "300 kW",
+    "email": "suporte@chargingtogether.pt",
+    "fee": "yes",
+    "manufacturer": "Alpitronic",
+    "maxstay": "unlimited",
+    "model": "HYC_300",
+    "motorcar": "yes",
+    "name": "LGA-00040",
+    "network": "Mobi.E",
+    "old_ref": "LGA-00031",
+    "opening_hours": "24/7",
+    "operator": "Charging Together",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 917 576",
+    "ref": "LGA-00040",
+    "ref:EU:EVSE": "PT*FCT*E*LGA*00040*01;PT*FCT*E*LGA*00040*02;PT*FCT*E*LGA*00040*03",
+    "socket:chademo": "1",
+    "socket:chademo:current": "200",
+    "socket:chademo:output": "80 kW",
+    "socket:chademo:voltage": "500",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "500",
+    "socket:type2_combo:output": "150 kW",
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://www.mobie.pt"
   }
 },
 {
@@ -11933,6 +11980,80 @@
     "socket:type2_combo:output": "50 kW",
     "socket:type2_combo:voltage": "1000",
     "website": "https://www.mobie.pt/"
+  }
+},
+{
+  "type": "node",
+  "id": 12697471128,
+  "lat": 37.1277581,
+  "lon": -8.2785193,
+  "tags": {
+    "access": "yes",
+    "authentication:membership_card": "no",
+    "authentication:none": "no",
+    "brand": "Iberdrola bp pulse",
+    "capacity": "2",
+    "charge_point:output": "50 kW",
+    "email": "suporte@chargingtogether.pt",
+    "fee": "yes",
+    "man_made": "charge_point",
+    "manufacturer": "Alpitronic",
+    "maxstay": "unlimited",
+    "model": "HYC_50",
+    "motorcar": "yes",
+    "network": "Iberdrola BP Pulse",
+    "opening_hours": "24/7",
+    "operator": "Charging Together",
+    "parking:fee": "no",
+    "payment:app": "no",
+    "payment:cards": "yes",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 917 576",
+    "ref": "ABF-00102",
+    "ref:EU:EVSE": "PT*FCT*E*ABF*00102*01;PT*FCT*E*ABF*00102*02",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "150",
+    "socket:type2_combo:output": "50 kW",
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://iberdrola-bppulse.es/"
+  }
+},
+{
+  "type": "node",
+  "id": 12697471130,
+  "lat": 37.1279090,
+  "lon": -8.2785212,
+  "tags": {
+    "access": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Iberdrola bp pulse",
+    "capacity": "2",
+    "charge_point:output": "400 kW",
+    "email": "suporte@chargingtogether.pt",
+    "fee": "yes",
+    "man_made": "charge_point",
+    "manufacturer": "Alpitronic",
+    "maxstay": "unlimited",
+    "model": "HYC_400",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Charging Together",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 917 576",
+    "ref": "ABF-00105",
+    "ref:EU:EVSE": "PT*FCT*E*ABF*00105*01;PT*FCT*E*ABF*00105*02",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "500",
+    "socket:type2_combo:output": "200 kW",
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://iberdrola-bppulse.es/"
   }
 },
 {
@@ -29977,6 +30098,45 @@
 },
 {
   "type": "node",
+  "id": 13572718274,
+  "lat": 41.2870682,
+  "lon": -8.0953164,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Atlante",
+    "brand:wikidata": "Q126913632",
+    "capacity": "2",
+    "charging_station:output": "200 kW",
+    "email": "support.portugal@atlante.energy",
+    "fee": "yes",
+    "manufacturer": "Alpitronic",
+    "maxstay": "unlimited",
+    "model": "HYC_200",
+    "motorcar": "yes",
+    "name": "AMT-00042",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Atlante",
+    "operator:wikidata": "Q126913632",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 296 929;+351 234 246 050",
+    "ref": "AMT-00042",
+    "ref:EU:EVSE": "PT*ATL*EAMT*00042*1;PT*ATL*EAMT*00042*2",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "500",
+    "socket:type2_combo:output": "100 kW",
+    "socket:type2_combo:voltage": "1000"
+  }
+},
+{
+  "type": "node",
   "id": 13574319415,
   "lat": 39.7147883,
   "lon": -8.8312868,
@@ -42250,6 +42410,41 @@
 },
 {
   "type": "node",
+  "id": 14424428895,
+  "lat": 39.7515226,
+  "lon": -8.7908904,
+  "tags": {
+    "access": "yes",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Iberdrola bp pulse",
+    "capacity": "2",
+    "charge_point:output": "400 kW",
+    "fee": "yes",
+    "man_made": "charge_point",
+    "manufacturer": "Alpitronic",
+    "maxstay": "unlimited",
+    "model": "HYC_400",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Charging Together",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "ref": "LRA-00230",
+    "ref:EU:EVSE": "PT*FCT*E*LRA*00230*01;PT*FCT*E*LRA*00230*02",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "500",
+    "socket:type2_combo:output": "200 kW",
+    "socket:type2_combo:voltage": "1000"
+  }
+},
+{
+  "type": "node",
   "id": 14424428896,
   "lat": 39.7515545,
   "lon": -8.7909310,
@@ -42315,7 +42510,8 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "600",
     "socket:type2_combo:output": "400 kW",
-    "socket:type2_combo:voltage": "1000"
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://iberdrola-bppulse.es/"
   }
 },
 {
@@ -42350,7 +42546,8 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "600",
     "socket:type2_combo:output": "400 kW",
-    "socket:type2_combo:voltage": "1000"
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://iberdrola-bppulse.es/"
   }
 },
 {
@@ -42385,7 +42582,8 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "600",
     "socket:type2_combo:output": "400 kW",
-    "socket:type2_combo:voltage": "1000"
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://iberdrola-bppulse.es/"
   }
 },
 {

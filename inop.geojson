@@ -1361,11 +1361,11 @@
     "capacity": "2",
     "disused:amenity": "charging_station",
     "fee": "yes",
-    "fixme": "Verificar se ainda existe",
     "maxstay": "unlimited",
     "motorcar": "yes",
     "name": "FAR-90002",
     "network": "Mobi.E",
+    "note": "Ainda existe fisicamente, apesar de não aparecer nas bases de dados oficiais",
     "opening_hours": "24/7",
     "operator": "EDP",
     "operator:wikidata": "Q1341222",
@@ -6742,7 +6742,6 @@
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "50 kW",
     "socket:type2_combo:voltage": "500",
-    "website": "https://www.mobie.pt",
     "id": "node/8969154284"
   },
   "geometry": {
@@ -10778,7 +10777,9 @@
     "disused:man_made": "charge_point",
     "email": "support.portugal@atlante.energy",
     "fee": "yes",
+    "manufacturer": "wallbox",
     "maxstay": "unlimited",
+    "model": "SN 60",
     "motorcar": "yes",
     "network": "Mobi.E",
     "old_operator": "KLC",
@@ -10801,8 +10802,8 @@
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "150",
     "socket:type2_combo:output": "50 kW",
-    "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/",
+    "socket:type2_combo:voltage": "500",
+    "website": "https://atlante.energy/",
     "id": "node/11070119299"
   },
   "geometry": {
@@ -11670,7 +11671,7 @@
     "authentication:membership_card": "yes",
     "authentication:none": "no",
     "brand": "E-Plug",
-    "capacity": "2",
+    "capacity": "1",
     "charge_point:output": "50 kW",
     "disused:man_made": "charge_point",
     "email": "geral@eplug.pt",
@@ -15413,49 +15414,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12697471128",
-  "properties": {
-    "access": "yes",
-    "authentication:membership_card": "no",
-    "authentication:none": "no",
-    "brand": "Iberdrola bp pulse",
-    "capacity": "2",
-    "charge_point:output": "50 kW",
-    "disused:man_made": "charge_point",
-    "email": "suporte@chargingtogether.pt",
-    "fee": "yes",
-    "manufacturer": "Alpitronic",
-    "maxstay": "unlimited",
-    "model": "HYC_50",
-    "motorcar": "yes",
-    "network": "Iberdrola BP Pulse",
-    "opening_hours": "24/7",
-    "operator": "Charging Together",
-    "parking:fee": "no",
-    "payment:app": "no",
-    "payment:cards": "yes",
-    "payment:cash": "no",
-    "payment:membership_card": "yes",
-    "phone": "+351 800 917 576",
-    "ref": "ABF-00102",
-    "ref:EU:EVSE": "PT*FCT*E*ABF*00102*01;PT*FCT*E*ABF*00102*02",
-    "socket:type2_combo": "2",
-    "socket:type2_combo:current": "150",
-    "socket:type2_combo:output": "50 kW",
-    "socket:type2_combo:voltage": "1000",
-    "website": "https://iberdrola-bppulse.es/",
-    "id": "node/12697471128"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      -8.2785193,
-      37.1277581
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12697471129",
   "properties": {
     "access": "yes",
@@ -15850,50 +15808,6 @@
     "coordinates": [
       -9.1446175,
       38.7389232
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12717153479",
-  "properties": {
-    "access": "yes",
-    "authentication:app": "yes",
-    "authentication:membership_card": "yes",
-    "authentication:none": "no",
-    "brand": "MobiSmart",
-    "capacity": "1",
-    "disused:man_made": "charge_point",
-    "email": "info@mobismart.pt;info@evce.pt",
-    "fee": "yes",
-    "maxstay": "unlimited",
-    "motorcar": "yes",
-    "network": "Mobi.E",
-    "old_operator": "Plug Four The World",
-    "old_ref": "VNG-00185",
-    "old_ref:EU:EVSE": "PT*PFU*E*VNG*00185*01",
-    "opening_hours": "24/7",
-    "operator": "EVCE",
-    "parking:fee": "no",
-    "payment:app": "yes",
-    "payment:cards": "no",
-    "payment:cash": "no",
-    "payment:membership_card": "yes",
-    "phone": "+351 800 301 303",
-    "ref": "VNG-00245",
-    "ref:EU:EVSE": "PT*EVC*E*VNG*00245*01",
-    "socket:type2_cable": "1",
-    "socket:type2_cable:current": "32",
-    "socket:type2_cable:output": "22 kW",
-    "socket:type2_cable:voltage": "400",
-    "website": "https://www.mobie.pt/",
-    "id": "node/12717153479"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      -8.6353589,
-      41.126481
     ]
   }
 },
@@ -19115,51 +19029,6 @@
     "coordinates": [
       -9.259476,
       39.08188
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13572718274",
-  "properties": {
-    "access": "yes",
-    "authentication:membership_card": "yes",
-    "authentication:none": "no",
-    "brand": "Atlante",
-    "brand:wikidata": "Q126913632",
-    "capacity": "2",
-    "charging_station:output": "200 kW",
-    "disused:amenity": "charging_station",
-    "email": "support.portugal@atlante.energy",
-    "fee": "yes",
-    "manufacturer": "Alpitronic",
-    "maxstay": "unlimited",
-    "model": "HYC_200",
-    "motorcar": "yes",
-    "name": "AMT-00042",
-    "network": "Mobi.E",
-    "opening_hours": "24/7",
-    "operator": "Atlante",
-    "operator:wikidata": "Q126913632",
-    "parking:fee": "no",
-    "payment:app": "yes",
-    "payment:cards": "yes",
-    "payment:cash": "no",
-    "payment:membership_card": "yes",
-    "phone": "+351 800 296 929;+351 234 246 050",
-    "ref": "AMT-00042",
-    "ref:EU:EVSE": "PT*ATL*EAMT*00042*1;PT*ATL*EAMT*00042*2",
-    "socket:type2_combo": "2",
-    "socket:type2_combo:current": "500",
-    "socket:type2_combo:output": "100 kW",
-    "socket:type2_combo:voltage": "1000",
-    "id": "node/13572718274"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      -8.0953164,
-      41.2870682
     ]
   }
 },
