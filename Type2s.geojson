@@ -1671,8 +1671,10 @@
     "fee": "yes",
     "maxstay": "unlimited",
     "motorcar": "yes",
-    "name": "VNG-90014",
+    "name": "VNG-00269",
     "network": "Mobi.E",
+    "old_ref": "VNG-90014",
+    "old_ref:EU:EVSE": "PT*GLP*EVNG*90014*01;PT*GLP*EVNG*90014*02",
     "opening_hours": "24/7",
     "operator": "Galp Power",
     "operator:wikidata": "Q135275372",
@@ -1682,13 +1684,13 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 800 249 249",
-    "ref": "VNG-90014",
-    "ref:EU:EVSE": "PT*GLP*EVNG*90014*01;PT*GLP*EVNG*90014*02",
+    "ref": "VNG-00269",
+    "ref:EU:EVSE": "PT*GLP*EVNG*00269*01;PT*GLP*EVNG*00269*02",
     "socket:type2": "2",
     "socket:type2:current": "32",
-    "socket:type2:output": "7.4 kW",
-    "socket:type2:voltage": "230",
-    "website": "https://www.mobie.pt",
+    "socket:type2:output": "22 kW",
+    "socket:type2:voltage": "400",
+    "website": "https://www.galp.com/",
     "id": "node/3341796413"
   },
   "geometry": {
@@ -21920,8 +21922,8 @@
     "ref": "LRS-80003",
     "ref:EU:EVSE": "PT*GLP*ELRS*80003*01;PT*GLP*ELRS*80003*02",
     "socket:type2": "2",
-    "socket:type2:current": "16",
-    "socket:type2:output": "3.7 kW",
+    "socket:type2:current": "32",
+    "socket:type2:output": "7.4 kW",
     "socket:type2:voltage": "230",
     "website": "https://www.mobie.pt",
     "id": "node/8127241436"
@@ -36392,7 +36394,9 @@
     "email": "ajuda@powerdot.pt",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "Alfen",
     "maxstay": "unlimited",
+    "model": "Eve Double Pro-line",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -36410,7 +36414,7 @@
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt",
+    "website": "https://powerdot.eu/",
     "id": "node/8421438429"
   },
   "geometry": {
@@ -50355,8 +50359,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      -8.68085,
-      41.1795359
+      -8.6809574,
+      41.1795284
     ]
   }
 },
@@ -181285,6 +181289,50 @@
     "coordinates": [
       -8.9946511,
       38.658586
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13924300510",
+  "properties": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "wowplug",
+    "brand:wikidata": "Q137294207",
+    "capacity": "2",
+    "email": "suporte@wowplug.com",
+    "fee": "yes",
+    "manufacturer": "wowplug",
+    "maxstay": "unlimited",
+    "model": "eDOT",
+    "motorcar": "yes",
+    "name": "CNF-00012",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "True Kare",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "ref": "CNF-00012",
+    "ref:EU:EVSE": "PT*TRK*E*CNF*00012*01;PT*TRK*E*CNF*00012*02",
+    "socket:type2": "2",
+    "socket:type2:current": "32",
+    "socket:type2:output": "22 kW",
+    "socket:type2:voltage": "400",
+    "website": "https://www.wowplug.com/",
+    "id": "node/13924300510"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -8.0923828,
+      41.0726271
     ]
   }
 },

@@ -35120,6 +35120,7 @@
     "maxstay": "unlimited",
     "motorcar": "yes",
     "network": "Mobi.E",
+    "old_ref:EU:EVSE": "PT*EDP*E*PTM*00063*01;PT*EDP*E*PTM*00063*02",
     "opening_hours": "24/7",
     "operator": "EDP",
     "operator:wikidata": "Q1341222",
@@ -35130,7 +35131,7 @@
     "payment:membership_card": "yes",
     "phone": "+351 800 222 222",
     "ref": "PTM-00063",
-    "ref:EU:EVSE": "PT*EDP*E*PTM*00063*01;PT*EDP*E*PTM*00063*02",
+    "ref:EU:EVSE": "PT*EDP*EPTM*00063*1;PT*EDP*EPTM*00063*2",
     "socket:type2": "2",
     "socket:type2:current": "11",
     "socket:type2:output": "7.4 kW",
@@ -49959,6 +49960,130 @@
     "coordinates": [
       -7.4941028,
       41.2683557
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14477267938",
+  "properties": {
+    "access": "customers",
+    "amenity": "charging_station",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "capacity": "2",
+    "email": "morenergy@morenergy.pt",
+    "fee": "yes",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "name": "AJZPUB1",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Morenergy",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 239 810 309",
+    "ref": "AJZPUB1",
+    "ref:EU:EVSE": "PT*BBG*EAJZPUB00101;PT*BBG*EAJZPUB00102",
+    "socket:type2": "2",
+    "socket:type2:current": "32",
+    "socket:type2:output": "22 kW",
+    "socket:type2:voltage": "400",
+    "website": "https://morenergy.pt/",
+    "id": "node/14477267938"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -8.747551,
+      37.4066347
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14478803274",
+  "properties": {
+    "access": "customers",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "KLC",
+    "brand:wikidata": "Q127504745",
+    "capacity": "1",
+    "email": "apoio.cliente@kmlowcost.com",
+    "fee": "yes",
+    "man_made": "charge_point",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "KLC Serviços",
+    "operator:wikidata": "Q127504745",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 202 060",
+    "ref": "OBD-00030",
+    "ref:EU:EVSE": "PT*KLS*E*OBD*00030*01",
+    "socket:type2_cable": "1",
+    "socket:type2_cable:current": "32",
+    "socket:type2_cable:output": "22 kW",
+    "socket:type2_cable:voltage": "400",
+    "website": "https://klc.pt/",
+    "id": "node/14478803274"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -9.1482376,
+      39.3469658
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14478803281",
+  "properties": {
+    "access": "customers",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "KLC",
+    "brand:wikidata": "Q127504745",
+    "capacity": "1",
+    "email": "apoio.cliente@kmlowcost.com",
+    "fee": "yes",
+    "man_made": "charge_point",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "KLC Serviços",
+    "operator:wikidata": "Q127504745",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 202 060",
+    "ref": "OBD-00029",
+    "ref:EU:EVSE": "PT*KLS*E*OBD*00029*01",
+    "socket:type2_cable": "1",
+    "socket:type2_cable:current": "32",
+    "socket:type2_cable:output": "22 kW",
+    "socket:type2_cable:voltage": "400",
+    "website": "https://klc.pt/",
+    "id": "node/14478803281"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -9.1482643,
+      39.3469745
     ]
   }
 }

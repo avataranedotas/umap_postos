@@ -3340,7 +3340,8 @@
     "operator": "Powerdot",
     "operator:wikidata": "Q123574541",
     "parking:fee": "no",
-    "ref": "ALM-00060;ALM-00061"
+    "ref": "ALM-00060;ALM-00061",
+    "website": "https://powerdot.eu/"
   }
 },
 {
@@ -18707,24 +18708,28 @@
   "type": "way",
   "id": 1385658494,
   "bounds": {
-    "minlat": 41.1794887,
-    "minlon": -8.6808787,
-    "maxlat": 41.1795399,
-    "maxlon": -8.6807891
+    "minlat": 41.1794779,
+    "minlon": -8.6809854,
+    "maxlat": 41.1795443,
+    "maxlon": -8.6808245
   },
   "nodes": [
     12829178794,
     12829178793,
+    14477322902,
+    14477322903,
     12829178792,
     12829178791,
     12829178794
   ],
   "geometry": [
-    { "lat": 41.1794887, "lon": -8.6808754 },
-    { "lat": 41.1794920, "lon": -8.6807891 },
-    { "lat": 41.1795399, "lon": -8.6807924 },
-    { "lat": 41.1795366, "lon": -8.6808787 },
-    { "lat": 41.1794887, "lon": -8.6808754 }
+    { "lat": 41.1794779, "lon": -8.6809657 },
+    { "lat": 41.1794962, "lon": -8.6808836 },
+    { "lat": 41.1794954, "lon": -8.6808245 },
+    { "lat": 41.1795443, "lon": -8.6808248 },
+    { "lat": 41.1795435, "lon": -8.6809032 },
+    { "lat": 41.1795235, "lon": -8.6809854 },
+    { "lat": 41.1794779, "lon": -8.6809657 }
   ],
   "tags": {
     "access": "yes",
@@ -18734,7 +18739,7 @@
     "amenity": "charging_station",
     "brand": "Continente Plug&Charge",
     "brand:wikidata": "Q2995683",
-    "capacity": "3",
+    "capacity": "5",
     "description": "Postos de carga no piso 1 do estacionamento interior",
     "fee": "yes",
     "location": "underground",
@@ -18747,7 +18752,7 @@
     "operator:wikidata": "Q2995683",
     "parking:fee": "no",
     "phone": "+351 210 19 19 19",
-    "ref": "1984PL0001;1984PR0002",
+    "ref": "1984PL0001;1984PR0002;1984PR0003",
     "website": "https://plugcharge.continente.pt/"
   }
 },
@@ -29488,7 +29493,7 @@
     "parking:fee": "no",
     "phone": "+351 800 180 292",
     "ref": "ALM-00011;ALM-00013",
-    "website": "https://www.mobie.pt"
+    "website": "https://powerdot.eu/"
   }
 },
 {
@@ -30121,10 +30126,10 @@
   "type": "way",
   "id": 1423022143,
   "bounds": {
-    "minlat": 38.7075195,
+    "minlat": 38.7075198,
     "minlon": -9.1465771,
     "maxlat": 38.7075740,
-    "maxlon": -9.1464013
+    "maxlon": -9.1463376
   },
   "nodes": [
     13077902269,
@@ -30135,8 +30140,8 @@
   ],
   "geometry": [
     { "lat": 38.7075204, "lon": -9.1465771 },
-    { "lat": 38.7075195, "lon": -9.1464017 },
-    { "lat": 38.7075730, "lon": -9.1464013 },
+    { "lat": 38.7075198, "lon": -9.1463380 },
+    { "lat": 38.7075733, "lon": -9.1463376 },
     { "lat": 38.7075740, "lon": -9.1465767 },
     { "lat": 38.7075204, "lon": -9.1465771 }
   ],
@@ -30145,7 +30150,7 @@
     "amenity": "charging_station",
     "brand": "telpark",
     "brand:wikidata": "Q124151364",
-    "capacity": "6",
+    "capacity": "8",
     "fee": "yes",
     "indoor": "yes",
     "level": "-1",
@@ -57498,15 +57503,15 @@
     "fee": "yes",
     "maxstay": "unlimited",
     "motorcar": "yes",
-    "name": "VNG-00073/238…240",
+    "name": "VNG-00238…240/272",
     "network": "Mobi.E",
     "opening_hours": "24/7",
     "operator": "EDP",
     "operator:wikidata": "Q1341222",
     "parking:fee": "no",
     "phone": "+351 800 222 222",
-    "ref": "VNG-00073;VNG-00238;VNG-00239;VNG-00240",
-    "website": "https://www.mobie.pt"
+    "ref": "VNG-00238;VNG-00239;VNG-00240;VNG-00272",
+    "website": "https://www.edp.pt/"
   }
 },
 {
@@ -74801,14 +74806,15 @@
     "fee": "yes",
     "maxstay": "unlimited",
     "motorcar": "yes",
+    "name": "LRA-00231/232/233",
     "network": "Mobi.E",
     "opening_hours": "24/7",
     "operator": "Repsol",
     "operator:wikidata": "Q174747",
     "parking:fee": "no",
     "phone": "+351 800 226 624",
-    "ref": "LRA-?????",
-    "website": "https://www.mobie.pt"
+    "ref": "LRA-00231;LRA-00232;LRA-00233",
+    "website": "https://www.repsol.pt/"
   }
 },
 {
@@ -78590,16 +78596,19 @@
     "amenity": "charging_station",
     "brand": "Enable Mobility",
     "capacity": "8",
+    "charging_station:output": "950 kW",
     "email": "support@enable-mobility.com",
     "fee": "yes",
     "maxstay": "unlimited",
     "motorcar": "yes",
+    "name": "MAI-00095…98",
     "network": "Mobi.E",
     "opening_hours": "24/7",
     "operator": "Enable Mobility Solutions",
     "parking:fee": "no",
     "phone": "+351 800 207 020",
-    "ref": "MAI-?????"
+    "ref": "MAI-00095;MAI-00096;MAI-00097;MAI-00098",
+    "website": "https://www.enable-mobility.com/"
   }
 },
 {
@@ -89761,6 +89770,96 @@
     "phone": "+351 800 100 303",
     "ref": "PVZ-00002",
     "website": "https://www.prio.pt/"
+  }
+},
+{
+  "type": "way",
+  "id": 1593023587,
+  "bounds": {
+    "minlat": 38.7627402,
+    "minlon": -9.1587241,
+    "maxlat": 38.7628585,
+    "maxlon": -9.1585445
+  },
+  "nodes": [
+    14477234711,
+    14477234717,
+    14477234706,
+    14477234705,
+    14477234711
+  ],
+  "geometry": [
+    { "lat": 38.7628163, "lon": -9.1585445 },
+    { "lat": 38.7627402, "lon": -9.1586870 },
+    { "lat": 38.7627824, "lon": -9.1587241 },
+    { "lat": 38.7628585, "lon": -9.1585816 },
+    { "lat": 38.7628163, "lon": -9.1585445 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Galp electric",
+    "brand:wikidata": "Q135275372",
+    "capacity": "6",
+    "email": "veiculoeletrico@galp.com",
+    "fee": "yes",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "name": "LSB-01568/1569/1570",
+    "network": "Mobi.E",
+    "opening_hours": "08:00-23:00",
+    "operator": "Galp Power",
+    "operator:wikidata": "Q135275372",
+    "parking:fee": "yes",
+    "phone": "+351 800 249 249",
+    "ref": "LSB-01568;LSB-01569;LSB-01570",
+    "website": "https://www.galp.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1593097253,
+  "bounds": {
+    "minlat": 39.3469175,
+    "minlon": -9.1483021,
+    "maxlat": 39.3469838,
+    "maxlon": -9.1482215
+  },
+  "nodes": [
+    14478803277,
+    14478803278,
+    14478803273,
+    14478803272,
+    14478803277
+  ],
+  "geometry": [
+    { "lat": 39.3469359, "lon": -9.1483021 },
+    { "lat": 39.3469175, "lon": -9.1482496 },
+    { "lat": 39.3469654, "lon": -9.1482215 },
+    { "lat": 39.3469838, "lon": -9.1482739 },
+    { "lat": 39.3469359, "lon": -9.1483021 }
+  ],
+  "tags": {
+    "access": "customers",
+    "amenity": "charging_station",
+    "brand": "KLC",
+    "brand:wikidata": "Q127504745",
+    "capacity": "2",
+    "email": "apoio.cliente@kmlowcost.com",
+    "fee": "yes",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "KLC Serviços",
+    "operator:wikidata": "Q127504745",
+    "parking:fee": "no",
+    "phone": "+351 800 202 060",
+    "ref": "OBD-00029;OBD-00030",
+    "website": "https://klc.pt/"
   }
 }
 
