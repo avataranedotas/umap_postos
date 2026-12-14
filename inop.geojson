@@ -1271,13 +1271,16 @@
     "capacity": "2",
     "disused:amenity": "charging_station",
     "fee": "yes",
+    "manufacturer": "Efacec",
     "maxstay": "unlimited",
+    "model": "Public Charger G2",
     "motorcar": "yes",
     "name": "VRS-90001",
     "network": "Mobi.E",
     "opening_hours": "24/7",
     "operator": "EDP",
     "operator:wikidata": "Q1341222",
+    "panoramax": "60a85152-8538-4bf9-8ac7-10894153922b",
     "parking:fee": "no",
     "payment:app": "yes",
     "payment:cards": "no",
@@ -1290,7 +1293,7 @@
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt",
+    "website": "https://www.edp.pt/",
     "id": "node/7070505494"
   },
   "geometry": {
@@ -1336,7 +1339,7 @@
     "socket:type2:current": "16",
     "socket:type2:output": "3.7 kW",
     "socket:type2:voltage": "230",
-    "website": "https://www.mobie.pt",
+    "website": "https://www.edp.pt/",
     "id": "node/7126770376"
   },
   "geometry": {
@@ -1406,7 +1409,9 @@
     "disused:amenity": "charging_station",
     "email": "geral@eplug.pt",
     "fee": "yes",
+    "manufacturer": "Efacec",
     "maxstay": "unlimited",
+    "model": "Public Charger G2",
     "motorcar": "yes",
     "name": "LLE-00053",
     "network": "Mobi.E",
@@ -1424,7 +1429,6 @@
     "socket:type2:current": "32",
     "socket:type2:output": "7.4 kW",
     "socket:type2:voltage": "230",
-    "website": "https://www.mobie.pt",
     "id": "node/7133188012"
   },
   "geometry": {
@@ -1816,6 +1820,7 @@
     "opening_hours": "24/7",
     "operator": "Galp Power",
     "operator:wikidata": "Q135275372",
+    "panoramax": "a4436b01-a017-4f10-824f-fe78d1ff1e99",
     "parking:fee": "no",
     "payment:app": "yes",
     "payment:cards": "no",
@@ -1836,7 +1841,7 @@
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "50 kW",
     "socket:type2_combo:voltage": "500",
-    "website": "https://www.mobie.pt",
+    "website": "https://www.galp.com/",
     "id": "node/7788236487"
   },
   "geometry": {
@@ -2354,6 +2359,60 @@
     "coordinates": [
       -9.0439146,
       38.8888621
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/8066793641",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Figueira da Foz",
+    "addr:street": "Avenida Saraiva de Carvalho",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "EVpower",
+    "capacity": "2",
+    "charging_station:output": "72 kW",
+    "disused:amenity": "charging_station",
+    "email": "suporte@evpower.pt",
+    "fee": "yes",
+    "manufacturer": "Efacec",
+    "maxstay": "unlimited",
+    "model": "QC45",
+    "motorcar": "yes",
+    "name": "FIG-00002",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "EV Power",
+    "parking:fee": "yes",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 254 565",
+    "ref": "FIG-00002",
+    "ref:EU:EVSE": "PT*EVP*E*FIG*00002*01;PT*EVP*E*FIG*00002*02;PT*EVP*E*FIG*00002*03",
+    "socket:chademo": "1",
+    "socket:chademo:current": "120",
+    "socket:chademo:output": "50 kW",
+    "socket:chademo:voltage": "500",
+    "socket:type2_cable": "1",
+    "socket:type2_cable:current": "32",
+    "socket:type2_cable:output": "22 kW",
+    "socket:type2_cable:voltage": "400",
+    "socket:type2_combo": "1",
+    "socket:type2_combo:current": "125",
+    "socket:type2_combo:output": "50 kW",
+    "socket:type2_combo:voltage": "500",
+    "id": "node/8066793641"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -8.8540342,
+      40.1478177
     ]
   }
 },
@@ -4110,48 +4169,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/8149363332",
-  "properties": {
-    "access": "yes",
-    "authentication:app": "yes",
-    "authentication:membership_card": "yes",
-    "authentication:none": "no",
-    "brand": "edp Charge",
-    "brand:wikidata": "Q1341222",
-    "capacity": "2",
-    "disused:man_made": "charge_point",
-    "fee": "yes",
-    "maxstay": "unlimited",
-    "motorcar": "yes",
-    "network": "Mobi.E",
-    "opening_hours": "24/7",
-    "operator": "EDP",
-    "operator:wikidata": "Q1341222",
-    "parking:fee": "no",
-    "payment:app": "yes",
-    "payment:cards": "no",
-    "payment:cash": "no",
-    "payment:membership_card": "yes",
-    "phone": "+351 800 222 222",
-    "ref": "LSB-91090",
-    "ref:EU:EVSE": "PT*EDP*E*LSB*91090*1;PT*EDP*E*LSB*91090*2",
-    "socket:type2": "2",
-    "socket:type2:current": "16",
-    "socket:type2:output": "3.7 kW",
-    "socket:type2:voltage": "230",
-    "website": "https://www.mobie.pt",
-    "id": "node/8149363332"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      -9.179636,
-      38.7439088
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/8149431046",
   "properties": {
     "access": "yes",
@@ -4258,6 +4275,7 @@
     "network": "Mobi.E",
     "opening_hours": "24/7",
     "operator": "Loulé Concelho Global",
+    "panoramax": "899ab8b3-c951-41d3-aa7a-5e2c0b479567",
     "parking:fee": "no",
     "payment:app": "yes",
     "payment:cards": "no",
@@ -4278,7 +4296,6 @@
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "50 kW",
     "socket:type2_combo:voltage": "500",
-    "website": "https://www.mobie.pt",
     "id": "node/8161502326"
   },
   "geometry": {
@@ -4791,12 +4808,15 @@
     "disused:amenity": "charging_station",
     "email": "geral@lcglobal.pt",
     "fee": "yes",
+    "manufacturer": "enelion",
     "maxstay": "unlimited",
+    "model": "Vertica",
     "motorcar": "yes",
     "name": "LLE-00068",
     "network": "Mobi.E",
     "opening_hours": "24/7",
     "operator": "Loulé Concelho Global",
+    "panoramax": "03592093-1cbb-4db4-9ba1-cfc804f1ac9c",
     "parking:fee": "no",
     "payment:app": "yes",
     "payment:cards": "no",
@@ -4809,7 +4829,6 @@
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt",
     "id": "node/8269938603"
   },
   "geometry": {
@@ -4833,12 +4852,15 @@
     "disused:amenity": "charging_station",
     "email": "geral@lcglobal.pt",
     "fee": "yes",
+    "manufacturer": "enelion",
     "maxstay": "unlimited",
+    "model": "Vertica",
     "motorcar": "yes",
     "name": "LLE-00067",
     "network": "Mobi.E",
     "opening_hours": "24/7",
     "operator": "Loulé Concelho Global",
+    "panoramax": "8936dbdc-bcec-4d17-a395-1cda020eca81",
     "parking:fee": "no",
     "payment:app": "yes",
     "payment:cards": "no",
@@ -4851,7 +4873,6 @@
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt",
     "id": "node/8269938604"
   },
   "geometry": {
@@ -4875,12 +4896,15 @@
     "disused:amenity": "charging_station",
     "email": "geral@lcglobal.pt",
     "fee": "yes",
+    "manufacturer": "enelion",
     "maxstay": "unlimited",
+    "model": "Vertica",
     "motorcar": "yes",
     "name": "LLE-00063",
     "network": "Mobi.E",
     "opening_hours": "24/7",
     "operator": "Loulé Concelho Global",
+    "panoramax": "f823f564-8b08-47f5-a412-e65b3975b90a",
     "parking:fee": "no",
     "payment:app": "yes",
     "payment:cards": "no",
@@ -4893,7 +4917,6 @@
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt",
     "id": "node/8269938605"
   },
   "geometry": {
@@ -4917,11 +4940,14 @@
     "disused:man_made": "charge_point",
     "email": "geral@lcglobal.pt",
     "fee": "yes",
+    "manufacturer": "enelion",
     "maxstay": "unlimited",
+    "model": "Vertica",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
     "operator": "Loulé Concelho Global",
+    "panoramax": "c7ebda06-0ca1-4d89-b5ac-d9d7a700ff9e",
     "parking:fee": "no",
     "payment:app": "yes",
     "payment:cards": "no",
@@ -4934,7 +4960,6 @@
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt",
     "id": "node/8269958548"
   },
   "geometry": {
@@ -4957,12 +4982,15 @@
     "disused:amenity": "charging_station",
     "email": "geral@lcglobal.pt",
     "fee": "yes",
+    "manufacturer": "enelion",
     "maxstay": "unlimited",
+    "model": "Vertica",
     "motorcar": "yes",
     "name": "LLE-00065",
     "network": "Mobi.E",
     "opening_hours": "24/7",
     "operator": "Loulé Concelho Global",
+    "panoramax": "6ca7328a-c839-48ab-9272-02c954e4ea42",
     "parking:fee": "no",
     "payment:app": "yes",
     "payment:cards": "no",
@@ -4976,7 +5004,6 @@
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
     "start_date": "2021-03-21",
-    "website": "https://www.mobie.pt",
     "id": "node/8269974328"
   },
   "geometry": {
@@ -5001,13 +5028,16 @@
     "capacity": "2",
     "disused:amenity": "charging_station",
     "fee": "yes",
+    "manufacturer": "Magnum Cap",
     "maxstay": "unlimited",
+    "model": "MC CWB",
     "motorcar": "yes",
     "name": "MTL-90001",
     "network": "Mobi.E",
     "opening_hours": "24/7",
     "operator": "EDP",
     "operator:wikidata": "Q1341222",
+    "panoramax": "fec3001d-b6cf-4a77-bd78-0f5d63d0598f",
     "parking:fee": "no",
     "payment:app": "yes",
     "payment:cards": "no",
@@ -5020,14 +5050,14 @@
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt",
+    "website": "https://www.edp.pt/",
     "id": "node/8270219483"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      -7.6588078,
-      37.64152
+      -7.6588346,
+      37.6414924
     ]
   }
 },
@@ -6961,6 +6991,7 @@
     "opening_hours": "24/7",
     "operator": "KLC Serviços",
     "operator:wikidata": "Q127504745",
+    "panoramax": "8ccfad0b-26e8-4f46-b9e6-f69862e84841",
     "parking:fee": "no",
     "payment:app": "yes",
     "payment:cards": "no",
@@ -6973,7 +7004,7 @@
     "socket:type2_cable:current": "32",
     "socket:type2_cable:output": "22 kW",
     "socket:type2_cable:voltage": "400",
-    "website": "https://www.mobie.pt",
+    "website": "https://klc.pt/",
     "id": "node/8989497399"
   },
   "geometry": {
@@ -7429,46 +7460,6 @@
     "coordinates": [
       -8.6334151,
       42.0314185
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/9238885739",
-  "properties": {
-    "access": "yes",
-    "authentication:membership_card": "yes",
-    "authentication:none": "no",
-    "capacity": "1",
-    "disused:amenity": "charging_station",
-    "fee": "yes",
-    "maxstay": "unlimited",
-    "motorcar": "yes",
-    "name": "OER-00163",
-    "network": "Mobi.E",
-    "old_ref": "OER-00107",
-    "opening_hours": "24/7",
-    "operator": "GreenCharge",
-    "parking:fee": "no",
-    "payment:app": "yes",
-    "payment:cards": "no",
-    "payment:cash": "no",
-    "payment:membership_card": "yes",
-    "phone": "+351 800 210 432",
-    "ref": "OER-00163",
-    "ref:EU:EVSE": "PT*GRN*E*OER*00163*1",
-    "socket:type2": "1",
-    "socket:type2:current": "32",
-    "socket:type2:output": "22 kW",
-    "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt/",
-    "id": "node/9238885739"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      -9.3021858,
-      38.7014646
     ]
   }
 },
@@ -7963,6 +7954,7 @@
     "socket:type2_combo:current": "150",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "1000",
+    "website": "https://www.repsol.pt/",
     "id": "node/9439257878"
   },
   "geometry": {
@@ -8009,6 +8001,62 @@
     "coordinates": [
       -8.0916326,
       41.2730966
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/9455582851",
+  "properties": {
+    "access": "yes",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Powerdot",
+    "brand:wikidata": "Q123574541",
+    "capacity": "2",
+    "charging_station:output": "72 kW",
+    "disused:amenity": "charging_station",
+    "email": "ajuda@powerdot.pt",
+    "fee": "yes",
+    "indoor": "yes",
+    "manufacturer": "Efacec",
+    "maxstay": "unlimited",
+    "model": "QC45",
+    "motorcar": "yes",
+    "name": "VFR-00013",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Powerdot",
+    "operator:wikidata": "Q123574541",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 180 292",
+    "ref": "VFR-00013",
+    "ref:EU:EVSE": "PT*HRZ*E*VFR*00013*01;PT*HRZ*E*VFR*00013*02;PT*HRZ*E*VFR*00013*03",
+    "socket:chademo": "1",
+    "socket:chademo:current": "120",
+    "socket:chademo:output": "49 kW",
+    "socket:chademo:voltage": "500",
+    "socket:type2_cable": "1",
+    "socket:type2_cable:current": "32",
+    "socket:type2_cable:output": "22 kW",
+    "socket:type2_cable:voltage": "400",
+    "socket:type2_combo": "1",
+    "socket:type2_combo:current": "125",
+    "socket:type2_combo:output": "49 kW",
+    "socket:type2_combo:voltage": "500",
+    "website": "https://powerdot.eu/",
+    "id": "node/9455582851"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -8.5697892,
+      40.9884598
     ]
   }
 },
@@ -10723,13 +10771,16 @@
     "disused:amenity": "charging_station",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
+    "manufacturer": "i-charging",
     "maxstay": "unlimited",
+    "model": "blueberry PLUS",
     "motorcar": "yes",
     "name": "LLE-00118",
     "network": "Mobi.E",
     "opening_hours": "24/7",
     "operator": "Galp Power",
     "operator:wikidata": "Q135275372",
+    "panoramax": "536cf99d-92de-48a9-b2c8-be1dc1ebea06",
     "parking:fee": "no",
     "payment:app": "yes",
     "payment:cards": "no",
@@ -10746,7 +10797,7 @@
     "socket:type2_combo:current": "250",
     "socket:type2_combo:output": "100 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/",
+    "website": "https://www.galp.com/",
     "id": "node/10773710820"
   },
   "geometry": {
@@ -11772,6 +11823,7 @@
     "network": "Mobi.E",
     "opening_hours": "24/7",
     "operator": "SOLX",
+    "panoramax": "66f8582b-8f61-4356-85b9-21e87b5db901",
     "parking:fee": "no",
     "payment:app": "yes",
     "payment:cards": "no",
@@ -12765,6 +12817,56 @@
     "coordinates": [
       -9.1261503,
       38.6250766
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11947706715",
+  "properties": {
+    "access": "yes",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "edp Charge",
+    "brand:wikidata": "Q1341222",
+    "capacity": "2",
+    "charging_station:output": "120 kW",
+    "disused:amenity": "charging_station",
+    "fee": "yes",
+    "manufacturer": "Starcharge",
+    "maxstay": "unlimited",
+    "model": "Titan V3",
+    "motorcar": "yes",
+    "name": "TMR-00038",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "EDP",
+    "operator:wikidata": "Q1341222",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 222 222",
+    "ref": "TMR-00038",
+    "ref:EU:EVSE": "PT*EDP*ETMR*00038*1;PT*EDP*ETMR*00038*2",
+    "socket:chademo": "1",
+    "socket:chademo:current": "125",
+    "socket:chademo:output": "50 kW",
+    "socket:chademo:voltage": "500",
+    "socket:type2_combo": "1",
+    "socket:type2_combo:current": "300",
+    "socket:type2_combo:output": "120 kW",
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://www.edp.pt/",
+    "id": "node/11947706715"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -8.3976391,
+      39.6028161
     ]
   }
 },
@@ -14071,51 +14173,6 @@
     "coordinates": [
       -8.8500415,
       39.6640848
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12396758435",
-  "properties": {
-    "access": "yes",
-    "authentication:app": "yes",
-    "authentication:membership_card": "yes",
-    "authentication:none": "no",
-    "brand": "edp Charge",
-    "brand:wikidata": "Q1341222",
-    "capacity": "2",
-    "charge_point:output": "120 kW",
-    "disused:man_made": "charge_point",
-    "fee": "yes",
-    "manufacturer": "Starcharge",
-    "maxstay": "unlimited",
-    "model": "Titan V3",
-    "motorcar": "yes",
-    "network": "Mobi.E",
-    "opening_hours": "24/7",
-    "operator": "EDP",
-    "operator:wikidata": "Q1341222",
-    "parking:fee": "no",
-    "payment:app": "yes",
-    "payment:cards": "no",
-    "payment:cash": "no",
-    "payment:membership_card": "yes",
-    "phone": "+351 800 222 222",
-    "ref": "SBA-00009",
-    "ref:EU:EVSE": "PT*EDP*ESBA*00009*1;PT*EDP*ESBA*00009*2",
-    "socket:type2_combo": "2",
-    "socket:type2_combo:current": "300",
-    "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
-    "website": "https://www.edp.pt/",
-    "id": "node/12396758435"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      -7.8932278,
-      37.1499639
     ]
   }
 },
@@ -15738,48 +15795,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12669135143",
-  "properties": {
-    "access": "yes",
-    "authentication:app": "yes",
-    "authentication:membership_card": "yes",
-    "authentication:none": "no",
-    "brand": "edp Charge",
-    "brand:wikidata": "Q1341222",
-    "capacity": "2",
-    "disused:man_made": "charge_point",
-    "fee": "yes",
-    "maxstay": "unlimited",
-    "motorcar": "yes",
-    "network": "Mobi.E",
-    "opening_hours": "24/7",
-    "operator": "EDP",
-    "operator:wikidata": "Q1341222",
-    "parking:fee": "no",
-    "payment:app": "yes",
-    "payment:cards": "no",
-    "payment:cash": "no",
-    "payment:membership_card": "yes",
-    "phone": "+351 800 222 222",
-    "ref": "LSB-91090",
-    "ref:EU:EVSE": "PT*EDP*E*LSB*91090*3;PT*EDP*E*LSB*91090*4",
-    "socket:type2": "2",
-    "socket:type2:current": "16",
-    "socket:type2:output": "3.7 kW",
-    "socket:type2:voltage": "230",
-    "website": "https://www.mobie.pt",
-    "id": "node/12669135143"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      -9.1796897,
-      38.7438333
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12669137804",
   "properties": {
     "access": "yes",
@@ -16952,7 +16967,7 @@
     "socket:type2:current": "16",
     "socket:type2:output": "3.7 kW",
     "socket:type2:voltage": "230",
-    "website": "https://www.mobie.pt",
+    "website": "https://www.edp.pt/",
     "id": "node/12735270168"
   },
   "geometry": {
@@ -19553,6 +19568,106 @@
 },
 {
   "type": "Feature",
+  "id": "node/13391265620",
+  "properties": {
+    "access": "yes",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Repsol",
+    "brand:wikidata": "Q174747",
+    "capacity": "2",
+    "charge_point:output": "150 kW",
+    "disused:man_made": "charge_point",
+    "email": "crc.mobilidade.eletrica.pt@repsol.com",
+    "fee": "yes",
+    "manufacturer": "Hellonext",
+    "maxstay": "unlimited",
+    "model": "H2 150",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Repsol",
+    "operator:wikidata": "Q174747",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 226 624",
+    "ref": "LRA-00183",
+    "ref:EU:EVSE": "PT*REP*E17484*1;PT*REP*E17484*2",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "250",
+    "socket:type2_combo:output": "150 kW",
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://www.repsol.pt/",
+    "id": "node/13391265620"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -8.7750467,
+      39.767661
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13391265631",
+  "properties": {
+    "access": "yes",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Repsol",
+    "brand:wikidata": "Q174747",
+    "capacity": "2",
+    "charge_point:output": "82 kW",
+    "disused:man_made": "charge_point",
+    "email": "crc.mobilidade.eletrica.pt@repsol.com",
+    "fee": "yes",
+    "manufacturer": "Volt-E",
+    "maxstay": "unlimited",
+    "model": "ST36STAT",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Repsol",
+    "operator:wikidata": "Q174747",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 226 624",
+    "ref": "LRA-00182",
+    "ref:EU:EVSE": "PT*REP*E*LRA*00182*01;PT*REP*E*LRA*00182*02;PT*REP*E*LRA*00182*03",
+    "socket:chademo": "1",
+    "socket:chademo:current": "120",
+    "socket:chademo:output": "50 kW",
+    "socket:chademo:voltage": "500",
+    "socket:type2_cable": "1",
+    "socket:type2_cable:current": "32",
+    "socket:type2_cable:output": "22 kW",
+    "socket:type2_cable:voltage": "400",
+    "socket:type2_combo": "1",
+    "socket:type2_combo:current": "150",
+    "socket:type2_combo:output": "60 kW",
+    "socket:type2_combo:voltage": "500",
+    "website": "https://www.repsol.pt/",
+    "id": "node/13391265631"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -8.774988,
+      39.7676857
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13398896202",
   "properties": {
     "access": "yes",
@@ -19945,6 +20060,51 @@
     "coordinates": [
       -9.1614063,
       38.8595884
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13806199084",
+  "properties": {
+    "access": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Powerdot",
+    "brand:wikidata": "Q123574541",
+    "capacity": "2",
+    "charge_point:output": "120 kW",
+    "disused:man_made": "charge_point",
+    "email": "ajuda@powerdot.pt",
+    "fee": "yes",
+    "manufacturer": "Starcharge",
+    "maxstay": "unlimited",
+    "model": "Titan V3",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "09:00-21:00",
+    "operator": "Powerdot",
+    "operator:wikidata": "Q123574541",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 180 292",
+    "ref": "VIS-00121",
+    "ref:EU:EVSE": "PT*HRZ*E*VIS*00121*01;PT*HRZ*E*VIS*00121*02",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "300",
+    "socket:type2_combo:output": "120 kW",
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://powerdot.eu/",
+    "id": "node/13806199084"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -7.9108534,
+      40.6294248
     ]
   }
 },
@@ -20544,6 +20704,48 @@
 },
 {
   "type": "Feature",
+  "id": "node/14095369138",
+  "properties": {
+    "access": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "KLC",
+    "brand:wikidata": "Q127504745",
+    "capacity": "1",
+    "disused:man_made": "charge_point",
+    "email": "apoio.cliente@kmlowcost.com",
+    "fee": "yes",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "KLC Serviços",
+    "operator:wikidata": "Q127504745",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 202 060",
+    "ref": "LOU-00024",
+    "ref:EU:EVSE": "PT*KLS*E*LOU*00024*01",
+    "socket:type2_cable": "1",
+    "socket:type2_cable:current": "32",
+    "socket:type2_cable:output": "22 kW",
+    "socket:type2_cable:voltage": "400",
+    "website": "https://klc.pt/",
+    "id": "node/14095369138"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -8.2933806,
+      41.2680443
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/14124879400",
   "properties": {
     "access": "yes",
@@ -20803,6 +21005,56 @@
     "coordinates": [
       -8.6587934,
       41.1823052
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14339805606",
+  "properties": {
+    "access": "yes",
+    "addr:city": "São Martinho do Porto",
+    "addr:postcode": "2760-642",
+    "addr:street": "Estrada da Nazaré",
+    "authentication:app": "yes",
+    "authentication:none": "no",
+    "brand": "Continente Plug&Charge",
+    "brand:wikidata": "Q2995683",
+    "capacity": "2",
+    "charge_point:output": "90 kW",
+    "disused:amenity": "charging_station",
+    "fee": "yes",
+    "fixme": "Mover para a localização exacta",
+    "location": "underground",
+    "manufacturer": "iskraemeco",
+    "maxstay": "unlimited",
+    "model": "iDual 90",
+    "motorcar": "yes",
+    "name": "Continente Bom Dia São Martinho do Porto",
+    "network": "Continente Plug&Charge",
+    "opening_hours": "08:00-21:00",
+    "operator": "Continente",
+    "operator:wikidata": "Q2995683",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "no",
+    "phone": "+351 210 19 19 19",
+    "ref": "6874PR0001",
+    "ref:EU:EVSE": "PT*CNT*E6874PR0001*1;PT*CNT*E6874PR0001*2",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "250",
+    "socket:type2_combo:output": "90 kW",
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://plugcharge.continente.pt/",
+    "id": "node/14339805606"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -9.1295361,
+      39.5026239
     ]
   }
 }
