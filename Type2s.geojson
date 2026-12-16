@@ -5771,6 +5771,53 @@
 },
 {
   "type": "Feature",
+  "id": "node/5137641529",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Évora",
+    "addr:postcode": "7000-671",
+    "addr:street": "Praça 1º Maio",
+    "amenity": "charging_station",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "edp Charge",
+    "brand:wikidata": "Q1341222",
+    "capacity": "2",
+    "fee": "yes",
+    "manufacturer": "Magnum Cap",
+    "maxstay": "unlimited",
+    "model": "MC CWB",
+    "motorcar": "yes",
+    "name": "EVR-90004",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "EDP",
+    "operator:wikidata": "Q1341222",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 222 222",
+    "ref": "EVR-90004",
+    "ref:EU:EVSE": "PT*EDP*EEVR*90004*1;PT*EDP*EEVR*90004*2",
+    "socket:type2": "2",
+    "socket:type2:current": "32",
+    "socket:type2:output": "22 kW",
+    "socket:type2:voltage": "400",
+    "website": "https://www.edp.pt/",
+    "id": "node/5137641529"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -7.9095724,
+      38.5690712
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/5137641530",
   "properties": {
     "access": "yes",
@@ -11816,6 +11863,7 @@
     "capacity": "2",
     "email": "support.portugal@atlante.energy",
     "fee": "yes",
+    "indoor": "yes",
     "level": "-1",
     "location": "underground",
     "man_made": "charge_point",
@@ -11839,7 +11887,7 @@
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt",
+    "website": "https://powerdot.eu/",
     "id": "node/8089402332"
   },
   "geometry": {
@@ -11863,6 +11911,7 @@
     "capacity": "2",
     "email": "support.portugal@atlante.energy",
     "fee": "yes",
+    "indoor": "yes",
     "level": "-1",
     "location": "underground",
     "man_made": "charge_point",
@@ -11886,7 +11935,7 @@
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt",
+    "website": "https://powerdot.eu/",
     "id": "node/8089402333"
   },
   "geometry": {
@@ -46889,8 +46938,8 @@
     "ref": "CRS-00002",
     "ref:EU:EVSE": "PT*REP*E*CRS*00002*1",
     "socket:type2": "1",
-    "socket:type2:current": "15",
-    "socket:type2:output": "10 kW",
+    "socket:type2:current": "16",
+    "socket:type2:output": "11 kW",
     "socket:type2:voltage": "400",
     "website": "https://www.mobie.pt",
     "id": "node/9856705301"
@@ -144348,7 +144397,9 @@
     "capacity": "1",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "Hellonext",
     "maxstay": "unlimited",
+    "model": "H1 22 Wall",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -144364,7 +144415,7 @@
     "socket:type2_cable:current": "32",
     "socket:type2_cable:output": "22 kW",
     "socket:type2_cable:voltage": "400",
-    "website": "https://www.mobie.pt/",
+    "website": "https://go-evio.com/",
     "id": "node/13072350974"
   },
   "geometry": {
@@ -145125,7 +145176,9 @@
     "capacity": "1",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "Hellonext",
     "maxstay": "unlimited",
+    "model": "H1 22 Wall",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -145141,7 +145194,7 @@
     "socket:type2_cable:current": "32",
     "socket:type2_cable:output": "22 kW",
     "socket:type2_cable:voltage": "400",
-    "website": "https://www.mobie.pt/",
+    "website": "https://go-evio.com/",
     "id": "node/13090767069"
   },
   "geometry": {
@@ -191190,6 +191243,48 @@
     "coordinates": [
       -9.1549659,
       38.7572654
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14386088124",
+  "properties": {
+    "access": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Galp electric",
+    "brand:wikidata": "Q135275372",
+    "capacity": "2",
+    "email": "veiculoeletrico@galp.com",
+    "fee": "yes",
+    "man_made": "charge_point",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Galp Power",
+    "operator:wikidata": "Q135275372",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 249 249",
+    "ref": "TNV-00039",
+    "ref:EU:EVSE": "PT*GLP*ETNV*00039*01;PT*GLP*ETNV*00039*02",
+    "socket:type2": "2",
+    "socket:type2:current": "32",
+    "socket:type2:output": "22 kW",
+    "socket:type2:voltage": "400",
+    "website": "https://www.galp.com/",
+    "id": "node/14386088124"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -8.5347438,
+      39.4701274
     ]
   }
 },
