@@ -44747,24 +44747,36 @@
     "coordinates": [
       [
         [
-          -8.8365935,
-          40.1673788
+          -8.8366028,
+          40.1673759
         ],
         [
-          -8.8365881,
-          40.1672724
+          -8.8366008,
+          40.1673547
         ],
         [
-          -8.8365186,
-          40.1672744
+          -8.8365988,
+          40.1673334
         ],
         [
-          -8.8365239,
-          40.1673809
+          -8.8365969,
+          40.1673122
         ],
         [
-          -8.8365935,
-          40.1673788
+          -8.8365929,
+          40.1672697
+        ],
+        [
+          -8.8365297,
+          40.1672731
+        ],
+        [
+          -8.8365396,
+          40.1673794
+        ],
+        [
+          -8.8366028,
+          40.1673759
         ]
       ]
     ]
@@ -238171,49 +238183,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/10075901096",
-  "properties": {
-    "access": "yes",
-    "authentication:app": "yes",
-    "authentication:membership_card": "yes",
-    "authentication:none": "no",
-    "brand": "Powerdot",
-    "brand:wikidata": "Q123574541",
-    "capacity": "2",
-    "email": "ajuda@powerdot.pt",
-    "fee": "yes",
-    "man_made": "charge_point",
-    "maxstay": "unlimited",
-    "motorcar": "yes",
-    "network": "Mobi.E",
-    "opening_hours": "24/7",
-    "operator": "Powerdot",
-    "operator:wikidata": "Q123574541",
-    "parking:fee": "no",
-    "payment:app": "yes",
-    "payment:cards": "no",
-    "payment:cash": "no",
-    "payment:membership_card": "yes",
-    "phone": "+351 800 180 292",
-    "ref": "FIG-00017",
-    "ref:EU:EVSE": "PT*HRZ*E*FIG*00017*01;PT*HRZ*E*FIG*00017*02",
-    "socket:type2_combo": "2",
-    "socket:type2_combo:current": "200",
-    "socket:type2_combo:output": "100 kW",
-    "socket:type2_combo:voltage": "500",
-    "website": "https://powerdot.eu/",
-    "id": "node/10075901096"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      -8.8365291,
-      40.1673594
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/10075901097",
   "properties": {
     "access": "yes",
@@ -293029,12 +292998,12 @@
   "id": "node/11432988426",
   "properties": {
     "access": "yes",
+    "amenity": "charging_station",
     "authentication:app": "yes",
     "authentication:membership_card": "yes",
     "authentication:none": "no",
     "brand": "High Green Power",
     "capacity": "1",
-    "disused:amenity": "charging_station",
     "fee": "yes",
     "maxstay": "unlimited",
     "motorcar": "yes",
@@ -488162,7 +488131,7 @@
 },
 {
   "type": "Feature",
-  "id": "node/13184932085",
+  "id": "node/13184932095",
   "properties": {
     "access": "yes",
     "authentication:app": "yes",
@@ -488197,13 +488166,56 @@
     "socket:type2_combo:output": "100 kW",
     "socket:type2_combo:voltage": "500",
     "website": "https://powerdot.eu/",
-    "id": "node/13184932085"
+    "id": "node/13184932095"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      -8.8365262,
-      40.1672958
+      -8.8365316,
+      40.1672944
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13184932097",
+  "properties": {
+    "access": "yes",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Powerdot",
+    "brand:wikidata": "Q123574541",
+    "capacity": "2",
+    "email": "ajuda@powerdot.pt",
+    "fee": "yes",
+    "man_made": "charge_point",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Powerdot",
+    "operator:wikidata": "Q123574541",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 180 292",
+    "ref": "FIG-00017",
+    "ref:EU:EVSE": "PT*HRZ*E*FIG*00017*01;PT*HRZ*E*FIG*00017*02",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "200",
+    "socket:type2_combo:output": "100 kW",
+    "socket:type2_combo:voltage": "500",
+    "website": "https://powerdot.eu/",
+    "id": "node/13184932097"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -8.8365376,
+      40.1673581
     ]
   }
 },
@@ -585966,9 +585978,9 @@
     "brand": "REMO",
     "capacity": "2",
     "charge_point:output": "200 kW",
-    "construction:man_made": "charge_point",
     "email": "renewing.charging@mota-engil.pt",
     "fee": "yes",
+    "man_made": "charge_point",
     "manufacturer": "Kempower",
     "maxstay": "unlimited",
     "model": "Satellite",
@@ -589118,8 +589130,8 @@
     "brand": "edp Charge",
     "brand:wikidata": "Q1341222",
     "capacity": "2",
-    "construction:man_made": "charge_point",
     "fee": "yes",
+    "man_made": "charge_point",
     "manufacturer": "Starcharge",
     "maxstay": "unlimited",
     "model": "Jupiter V3",
@@ -604547,8 +604559,8 @@
     "brand:wikidata": "Q2995683",
     "capacity": "2",
     "charge_point:output": "50 kW",
-    "construction:man_made": "charge_point",
     "fee": "yes",
+    "man_made": "charge_point",
     "manufacturer": "Alpitronic",
     "maxstay": "unlimited",
     "model": "HYC_50",
