@@ -3376,7 +3376,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "250",
     "socket:type2_combo:output": "150 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.repsol.pt/",
     "id": "node/12748870151"
   },
@@ -3424,7 +3424,7 @@
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "250",
     "socket:type2_combo:output": "150 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.repsol.pt/",
     "id": "node/12748870152"
   },
@@ -3677,7 +3677,7 @@
     "maxstay": "unlimited",
     "model": "Wallbox Duo",
     "motorcar": "yes",
-    "network": "Mobi.E",
+    "no:network": "yes",
     "opening_hours": "24/7",
     "operator": "GAPREI",
     "parking:fee": "yes",
@@ -3714,7 +3714,7 @@
     "maxstay": "unlimited",
     "model": "Wallbox Duo",
     "motorcar": "yes",
-    "network": "Mobi.E",
+    "no:network": "yes",
     "opening_hours": "24/7",
     "operator": "GAPREI",
     "parking:fee": "yes",
@@ -14537,7 +14537,10 @@
     "charge_point:output": "120 kW",
     "construction:man_made": "charge_point",
     "fee": "yes",
+    "fixme": "Confirmar se a corrente máxima é 200 ou 300A",
+    "manufacturer": "Starcharge",
     "maxstay": "unlimited",
+    "model": "Titan V3",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -17926,7 +17929,7 @@
     "operator:wikipedia": "en:IONITY",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
@@ -20158,7 +20161,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "300",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/",
     "id": "node/14395117990"
   },
@@ -20778,7 +20781,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "300",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/",
     "id": "node/14404098064"
   },
@@ -23746,50 +23749,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/14490491761",
-  "properties": {
-    "access": "yes",
-    "authentication:app": "yes",
-    "authentication:membership_card": "yes",
-    "authentication:none": "no",
-    "brand": "edp Charge",
-    "brand:wikidata": "Q1341222",
-    "capacity": "2",
-    "charge_point:output": "200 kW",
-    "construction:man_made": "charge_point",
-    "fee": "yes",
-    "maxstay": "unlimited",
-    "motorcar": "yes",
-    "network": "Mobi.E",
-    "opening_hours": "24/7",
-    "operator": "EDP",
-    "operator:ref": "EDP-BRG-00181",
-    "operator:wikidata": "Q1341222",
-    "parking:fee": "no",
-    "payment:app": "yes",
-    "payment:cards": "no",
-    "payment:cash": "no",
-    "payment:membership_card": "yes",
-    "phone": "+351 800 222 222",
-    "ref": "BRG-00181",
-    "ref:EU:EVSE": "PT*EDP*EBRG*00181*1;PT*EDP*EBRG*00181*2",
-    "socket:type2_combo": "2",
-    "socket:type2_combo:current": "500",
-    "socket:type2_combo:output": "200 kW",
-    "socket:type2_combo:voltage": "1000",
-    "website": "https://www.edp.pt/",
-    "id": "node/14490491761"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      -8.4399341,
-      41.5659192
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/14493515217",
   "properties": {
     "access": "yes",
@@ -24985,48 +24944,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/14513382070",
-  "properties": {
-    "access": "yes",
-    "authentication:membership_card": "yes",
-    "authentication:none": "no",
-    "brand": "REMO",
-    "capacity": "2",
-    "construction:amenity": "charging_station",
-    "email": "renewing.charging@mota-engil.pt",
-    "fee": "yes",
-    "maxstay": "unlimited",
-    "motorcar": "yes",
-    "name": "LRS-00192",
-    "network": "Mobi.E",
-    "opening_hours": "24/7",
-    "operator": "Mota Engil II",
-    "operator:wikidata": "Q1949595",
-    "parking:fee": "no",
-    "payment:app": "yes",
-    "payment:cards": "no",
-    "payment:cash": "no",
-    "payment:membership_card": "yes",
-    "phone": "+351 800 020 940",
-    "ref": "LRS-00192",
-    "ref:EU:EVSE": "PT*MOT*E*LRS*00192*01;PT*MOT*E*LRS*00192*02",
-    "socket:type2": "2",
-    "socket:type2:current": "32",
-    "socket:type2:output": "22 kW",
-    "socket:type2:voltage": "400",
-    "website": "https://me-remo.com/",
-    "id": "node/14513382070"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      -9.166853,
-      38.819293
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/14514452501",
   "properties": {
     "access": "yes",
@@ -25615,7 +25532,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "300",
     "socket:type2_combo:output": "150 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.prio.pt/",
     "id": "node/14521287929"
   },
@@ -26128,6 +26045,90 @@
     "coordinates": [
       -8.3162222,
       37.0873503
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14534187701",
+  "properties": {
+    "access": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Renewing",
+    "capacity": "2",
+    "charge_point:output": "300 kW",
+    "construction:man_made": "charge_point",
+    "email": "renewing.charging@mota-engil.pt",
+    "fee": "yes",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Mota Engil II",
+    "operator:wikidata": "Q1949595",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 020 940",
+    "ref": "BNV-00023",
+    "ref:EU:EVSE": "PT*MOT*E*BNV*00023*01;PT*MOT*E*BNV*00023*02",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "500",
+    "socket:type2_combo:output": "300 kW",
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://me-remo.com/",
+    "id": "node/14534187701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -8.8164611,
+      38.9715812
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14534187704",
+  "properties": {
+    "access": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Renewing",
+    "capacity": "2",
+    "charge_point:output": "300 kW",
+    "construction:man_made": "charge_point",
+    "email": "renewing.charging@mota-engil.pt",
+    "fee": "yes",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Mota Engil II",
+    "operator:wikidata": "Q1949595",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 020 940",
+    "ref": "BNV-00022",
+    "ref:EU:EVSE": "PT*MOT*E*BNV*00022*01;PT*MOT*E*BNV*00022*02",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "500",
+    "socket:type2_combo:output": "300 kW",
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://me-remo.com/",
+    "id": "node/14534187704"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -8.8164151,
+      38.9715548
     ]
   }
 }

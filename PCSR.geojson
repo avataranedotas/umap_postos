@@ -4335,9 +4335,9 @@
     "socket:chademo:output": "50 kW",
     "socket:chademo:voltage": "500",
     "socket:type2_combo": "1",
-    "socket:type2_combo:current": "200",
+    "socket:type2_combo:current": "300",
     "socket:type2_combo:output": "180 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/",
     "id": "node/10981659769"
   },
@@ -4473,9 +4473,9 @@
     "ref": "VFR-00064",
     "ref:EU:EVSE": "PT*GLP*EVFR*00064*01;PT*GLP*EVFR*00064*02",
     "socket:type2_combo": "2",
-    "socket:type2_combo:current": "200",
+    "socket:type2_combo:current": "300",
     "socket:type2_combo:output": "180 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/",
     "id": "node/11017553879"
   },
@@ -16493,7 +16493,7 @@
     "charging_station:output": "300 kW",
     "email": "suporte@chargingtogether.pt",
     "fee": "yes",
-    "fixme": "Verificar se aceita pagamento com cartão bancário",
+    "fixme": "Verificar se aceita pagamento com cartão bancário, confirmar a quantidade e tipo de fichas",
     "manufacturer": "Alpitronic",
     "maxstay": "unlimited",
     "model": "HYC_300",
@@ -18465,6 +18465,52 @@
     "coordinates": [
       -8.1057837,
       40.4405855
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12707369907",
+  "properties": {
+    "access": "yes",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Powerdot",
+    "brand:wikidata": "Q123574541",
+    "capacity": "2",
+    "charge_point:output": "320 kW",
+    "email": "ajuda@powerdot.pt",
+    "fee": "yes",
+    "man_made": "charge_point",
+    "manufacturer": "Starcharge",
+    "maxstay": "unlimited",
+    "model": "Aries Pro",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Powerdot",
+    "operator:wikidata": "Q123574541",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 180 292",
+    "ref": "SCD-00007",
+    "ref:EU:EVSE": "PT*HRZ*E*SCD*00007*01;PT*HRZ*E*SCD*00007*02",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "200",
+    "socket:type2_combo:output": "160 kW",
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://powerdot.eu/",
+    "id": "node/12707369907"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -8.105792,
+      40.440542
     ]
   }
 },
@@ -24247,7 +24293,7 @@
     "payment:membership_card": "no",
     "phone": "+351 300 527 476",
     "ref": "2A",
-    "ref:EU:EVSE": "PT*TSL*E20MJ4J",
+    "ref:EU:EVSE": "PT*TSL*E20MJ4M",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "615",
     "socket:type2_combo:output": "250 kW",
@@ -24331,7 +24377,7 @@
     "payment:membership_card": "no",
     "phone": "+351 300 527 476",
     "ref": "2C",
-    "ref:EU:EVSE": "PT*TSL*E20MJ5I",
+    "ref:EU:EVSE": "PT*TSL*E20MJ8J",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "615",
     "socket:type2_combo:output": "250 kW",
@@ -48740,6 +48786,52 @@
     "coordinates": [
       -9.1923183,
       38.7825879
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14490491761",
+  "properties": {
+    "access": "yes",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "edp Charge",
+    "brand:wikidata": "Q1341222",
+    "capacity": "2",
+    "charge_point:output": "200 kW",
+    "fee": "yes",
+    "man_made": "charge_point",
+    "manufacturer": "Alpitronic",
+    "maxstay": "unlimited",
+    "model": "HYC_200",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "EDP",
+    "operator:ref": "EDP-BRG-00181",
+    "operator:wikidata": "Q1341222",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 222 222",
+    "ref": "BRG-00181",
+    "ref:EU:EVSE": "PT*EDP*EBRG*00181*1;PT*EDP*EBRG*00181*2",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "500",
+    "socket:type2_combo:output": "200 kW",
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://www.edp.pt/",
+    "id": "node/14490491761"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -8.4399341,
+      41.5659192
     ]
   }
 },

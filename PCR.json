@@ -3441,7 +3441,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -15086,7 +15086,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "250",
     "socket:type2_combo:output": "90 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.prio.pt/"
   }
 },
@@ -18726,7 +18726,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "250",
     "socket:type2_combo:output": "90 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.prio.pt/"
   }
 },
@@ -19635,7 +19635,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -25127,6 +25127,7 @@
     "charging_station:output": "60 kW",
     "email": "electric@prioenergy.com",
     "fee": "yes",
+    "fixme": "Confirmar a tensão CCS na chapa",
     "manufacturer": "Hellonext",
     "maxstay": "unlimited",
     "model": "H2 60",
@@ -25150,7 +25151,7 @@
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "50 kW",
-    "socket:type2_combo:voltage": "500",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.prio.pt/"
   }
 },
@@ -34292,7 +34293,7 @@
     "ref": "FAR-00099",
     "ref:EU:EVSE": "PT*ATL*EFAR*00099*1;PT*ATL*EFAR*00099*2",
     "socket:type2_combo": "2",
-    "socket:type2_combo:current": "300",
+    "socket:type2_combo:current": "150",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "1000",
     "website": "https://atlante.energy/"
@@ -35419,6 +35420,55 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "375",
     "socket:type2_combo:output": "80 kW",
+    "socket:type2_combo:voltage": "500",
+    "website": "https://powerdot.eu/"
+  }
+},
+{
+  "type": "node",
+  "id": 10005184509,
+  "lat": 39.7657203,
+  "lon": -8.7805614,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Powerdot",
+    "brand:wikidata": "Q123574541",
+    "capacity": "3",
+    "charging_station:output": "72 kW",
+    "email": "ajuda@powerdot.pt",
+    "fee": "yes",
+    "manufacturer": "Kempower",
+    "maxstay": "unlimited",
+    "model": "Station Charger C501",
+    "motorcar": "yes",
+    "name": "LRA-00074",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Powerdot",
+    "operator:wikidata": "Q123574541",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 180 292",
+    "ref": "LRA-00074",
+    "ref:EU:EVSE": "PT*HRZ*E*LRA*00074*01;PT*HRZ*E*LRA*00074*02;PT*HRZ*E*LRA*00074*03",
+    "socket:chademo": "1",
+    "socket:chademo:current": "120",
+    "socket:chademo:output": "50 kW",
+    "socket:chademo:voltage": "500",
+    "socket:type2": "1",
+    "socket:type2:current": "32",
+    "socket:type2:output": "22 kW",
+    "socket:type2:voltage": "400",
+    "socket:type2_combo": "1",
+    "socket:type2_combo:current": "125",
+    "socket:type2_combo:output": "50 kW",
     "socket:type2_combo:voltage": "500",
     "website": "https://powerdot.eu/"
   }
@@ -37656,7 +37706,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -39597,7 +39647,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "250",
     "socket:type2_combo:output": "90 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -42647,7 +42697,7 @@
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -45583,11 +45633,7 @@
     "phone": "+351 800 296 929;+351 234 246 050",
     "ref": "LLE-00178",
     "ref:EU:EVSE": "PT*ATL*ELLE*00178*1;PT*ATL*ELLE*00178*2",
-    "socket:chademo": "1",
-    "socket:chademo:current": "120",
-    "socket:chademo:output": "50 kW",
-    "socket:chademo:voltage": "500",
-    "socket:type2_combo": "1",
+    "socket:type2_combo": "2",
     "socket:type2_combo:current": "300",
     "socket:type2_combo:output": "100 kW",
     "socket:type2_combo:voltage": "1000",
@@ -46231,6 +46277,51 @@
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "500",
     "website": "https://atlante.energy/"
+  }
+},
+{
+  "type": "node",
+  "id": 10809116536,
+  "lat": 41.1733167,
+  "lon": -8.5545437,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Galp electric",
+    "brand:wikidata": "Q135275372",
+    "capacity": "2",
+    "charging_station:output": "200 kW",
+    "covered": "yes",
+    "email": "veiculoeletrico@galp.com",
+    "fee": "yes",
+    "manufacturer": "Siemens",
+    "maxstay": "unlimited",
+    "model": "SICHARGE D 400",
+    "motorcar": "yes",
+    "name": "GDM-00077",
+    "network": "Mobi.E",
+    "old_operator": "Galp Geste",
+    "old_ref": "GDM-00031",
+    "old_ref:EU:EVSE": "PT*GLG*EGDM*00031*01;PT*GLG*EGDM*00031*02",
+    "opening_hours": "24/7",
+    "operator": "Galp Power",
+    "operator:wikidata": "Q135275372",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 249 249",
+    "ref": "GDM-00077",
+    "ref:EU:EVSE": "PT*GLP*EGDM*00077*01;PT*GLP*EGDM*00077*02",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "500",
+    "socket:type2_combo:output": "100 kW",
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -47963,7 +48054,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -49811,7 +49902,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -49832,7 +49923,9 @@
     "charging_station:output": "120 kW",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
+    "manufacturer": "Hellonext",
     "maxstay": "unlimited",
+    "model": "H2 120",
     "motorcar": "yes",
     "name": "SJM-00018",
     "network": "Mobi.E",
@@ -49850,7 +49943,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -49891,7 +49984,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -51629,6 +51722,7 @@
     "charge_point:output": "60 kW",
     "email": "electric@prioenergy.com",
     "fee": "yes",
+    "fixme": "Confirmar a tensão CCS na chapa",
     "man_made": "charge_point",
     "manufacturer": "Hellonext",
     "maxstay": "unlimited",
@@ -51652,7 +51746,7 @@
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "60 kW",
-    "socket:type2_combo:voltage": "500",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.prio.pt/"
   }
 },
@@ -53092,7 +53186,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -53300,7 +53394,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -54676,7 +54770,7 @@
     "ref": "BNV-00021",
     "ref:EU:EVSE": "PT*ATL*EBNV*00021*1;PT*ATL*EBNV*00021*2",
     "socket:type2_combo": "2",
-    "socket:type2_combo:current": "600",
+    "socket:type2_combo:current": "500",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "1000",
     "website": "https://atlante.energy/"
@@ -57155,7 +57249,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -57732,7 +57826,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -59850,7 +59944,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -60223,7 +60317,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -61055,7 +61149,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -61095,7 +61189,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -61805,7 +61899,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "250",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -62006,7 +62100,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -62047,7 +62141,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -62088,7 +62182,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -62772,7 +62866,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -63022,7 +63116,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -63063,7 +63157,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -63189,7 +63283,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -63628,7 +63722,7 @@
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -64105,7 +64199,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "150",
     "socket:type2_combo:output": "60 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -64185,7 +64279,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -67918,7 +68012,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -70188,7 +70282,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -70405,7 +70499,7 @@
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -84608,7 +84702,9 @@
     "fee": "yes",
     "location": "underground",
     "man_made": "charge_point",
+    "manufacturer": "Starcharge",
     "maxstay": "unlimited",
+    "model": "Titan V3",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -84616,7 +84712,7 @@
     "operator:wikidata": "Q123574541",
     "parking:fee": "yes",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 800 180 292",
@@ -91778,7 +91874,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -100690,7 +100786,7 @@
     "operator:wikidata": "Q2995683",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "no",
     "phone": "+351 210 19 19 19",
@@ -100735,7 +100831,7 @@
     "operator:wikidata": "Q2995683",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "no",
     "phone": "+351 210 19 19 19",
@@ -108391,7 +108487,7 @@
     "ref": "SXL-00094",
     "ref:EU:EVSE": "PT*ATL*ESXL*00094*1;PT*ATL*ESXL*00094*2",
     "socket:type2_combo": "2",
-    "socket:type2_combo:current": "300",
+    "socket:type2_combo:current": "250",
     "socket:type2_combo:output": "100 kW",
     "socket:type2_combo:voltage": "1000",
     "website": "https://atlante.energy/"
@@ -108431,7 +108527,7 @@
     "ref": "SXL-00093",
     "ref:EU:EVSE": "PT*ATL*ESXL*00093*1;PT*ATL*ESXL*00093*2",
     "socket:type2_combo": "2",
-    "socket:type2_combo:current": "300",
+    "socket:type2_combo:current": "250",
     "socket:type2_combo:output": "100 kW",
     "socket:type2_combo:voltage": "1000",
     "website": "https://atlante.energy/"
@@ -117143,7 +117239,7 @@
     "operator:wikidata": "Q2995683",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "no",
     "phone": "+351 210 19 19 19",
@@ -117187,7 +117283,7 @@
     "operator:wikidata": "Q2995683",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "no",
     "phone": "+351 210 19 19 19",
