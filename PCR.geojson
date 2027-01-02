@@ -39247,6 +39247,61 @@
 },
 {
   "type": "Feature",
+  "id": "node/9920134222",
+  "properties": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Repsol",
+    "brand:wikidata": "Q174747",
+    "capacity": "2",
+    "charging_station:output": "103 kW",
+    "email": "crc.mobilidade.eletrica.pt@repsol.com",
+    "fee": "yes",
+    "manufacturer": "Magnum Cap",
+    "maxstay": "unlimited",
+    "model": "MC QCA60",
+    "motorcar": "yes",
+    "name": "PRG-00002",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Repsol",
+    "operator:wikidata": "Q174747",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 226 624",
+    "ref": "PRG-00002",
+    "ref:EU:EVSE": "PT*REP*E*PRG*00002*01;PT*REP*E*PRG*00002*02;PT*REP*E*PRG*00002*03",
+    "socket:chademo": "1",
+    "socket:chademo:current": "125",
+    "socket:chademo:output": "50 kW",
+    "socket:chademo:voltage": "500",
+    "socket:type2_cable": "1",
+    "socket:type2_cable:current": "63",
+    "socket:type2_cable:output": "43 kW",
+    "socket:type2_cable:voltage": "400",
+    "socket:type2_combo": "1",
+    "socket:type2_combo:current": "150",
+    "socket:type2_combo:output": "60 kW",
+    "socket:type2_combo:voltage": "920",
+    "website": "https://www.repsol.pt/",
+    "id": "node/9920134222"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -7.7936671,
+      41.1646651
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/9920134223",
   "properties": {
     "access": "yes",
@@ -73717,6 +73772,7 @@
     "capacity": "2",
     "charging_station:output": "120 kW",
     "fee": "yes",
+    "fixme": "Verificar se aceita pagamento com cartão bancário",
     "maxstay": "unlimited",
     "motorcar": "yes",
     "name": "ACB-00020",
@@ -139599,6 +139655,50 @@
 },
 {
   "type": "Feature",
+  "id": "node/14530972071",
+  "properties": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "edp Charge",
+    "brand:wikidata": "Q1341222",
+    "capacity": "2",
+    "fee": "yes",
+    "fixme": "Mover para a localização exacta",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "name": "ABF-00206",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "EDP",
+    "operator:ref": "EDP-ABF-00206",
+    "operator:wikidata": "Q1341222",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 222 222",
+    "ref": "ABF-00206",
+    "ref:EU:EVSE": "PT*EDP*EABF*00206*1;PT*EDP*EABF*00206*2",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "200",
+    "socket:type2_combo:output": "60 kW",
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://www.edp.pt/",
+    "id": "node/14530972071"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -8.3162222,
+      37.0873503
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/14537637305",
   "properties": {
     "access": "yes",
@@ -139642,6 +139742,50 @@
     "coordinates": [
       -9.0347364,
       38.9024333
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14537645350",
+  "properties": {
+    "access": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "edp Charge",
+    "brand:wikidata": "Q1341222",
+    "capacity": "2",
+    "charge_point:output": "120 kW",
+    "fee": "yes",
+    "man_made": "charge_point",
+    "manufacturer": "Efacec",
+    "maxstay": "unlimited",
+    "model": "QC120",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "EDP",
+    "operator:ref": "EDP-GDM-00071",
+    "operator:wikidata": "Q1341222",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 222 222",
+    "ref": "GDM-00071",
+    "ref:EU:EVSE": "PT*EDP*EGDM*00071*1;PT*EDP*EGDM*00071*2",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "300",
+    "socket:type2_combo:output": "120 kW",
+    "socket:type2_combo:voltage": "1000",
+    "id": "node/14537645350"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -8.5433352,
+      41.1738908
     ]
   }
 },
